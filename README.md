@@ -11,6 +11,7 @@ Visit my Website [here](https://shawarma10.github.io/shawarma10/).
 
 ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
 ![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-%231D99F3.svg?style=for-the-badge&logo=kdeplasma&logoColor=white)
+![Zed](https://img.shields.io/badge/zedindustries-%23084CCF.svg?style=for-the-badge&logo=zedindustries&logoColor=white)
 ![Helix](https://img.shields.io/badge/Helix-%2328153e.svg?style=for-the-badge&logo=helix&logoColor=white)
 
 ## What I’m building
@@ -22,10 +23,10 @@ Visit my Website [here](https://shawarma10.github.io/shawarma10/).
 
 ## Setup
 - **OS:** CachyOS
-- **Editor:** VS Code
+- **Editor:** Zed
 - **Shell:** zsh
 - **Terminal:** WezTerm
-- **Favorite tools:** Linux, KDE Plasma, and Helix
+- **Favorite tools:** Linux, KDE Plasma, Zed and Helix
 
 ## Contact
 You can contact me at `shawarma10@proton.me`.
